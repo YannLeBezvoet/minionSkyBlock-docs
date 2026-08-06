@@ -1,0 +1,82 @@
+site_name: MinionSkyBlock Wiki
+site_description: Player wiki for the MinionSkyBlock data pack
+site_url: https://YannLeBezvoet.github.io/minionSkyBlock-docs/
+repo_url: https://github.com/YannLeBezvoet/minionSkyBlock
+repo_name: minionSkyBlock
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      accent: lime
+      toggle:
+        icon: material/weather-night
+        name: Passer en mode sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      accent: lime
+      toggle:
+        icon: material/weather-sunny
+        name: Passer en mode clair
+  features:
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Guide:
+      - Minions: guide/minions.md
+      - Mining dimension: guide/mining-dimension.md
+      - Special recipes: guide/special-recipes.md
+      - Tips: guide/tips.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - locale: en
+          name: English
+          default: true
+          build: true
+          theme:
+            language: en
+        - locale: fr
+          name: Français
+          build: true
+          site_description: Wiki joueur pour le datapack MinionSkyBlock
+          theme:
+            language: fr
+          nav_translations:
+            Home: Accueil
+            Getting started: Premiers pas
+            Guide: Guide
+            Minions: Minions
+            Mining dimension: Dimension minière
+            Special recipes: Recettes spéciales
+            Tips: Astuces
