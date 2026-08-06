@@ -36,6 +36,7 @@ nav:
   - Home: index.md
   - Getting started: getting-started.md
   - Guide:
+      - guide/index.md
       - Minions: guide/minions.md
       - Mining dimension: guide/mining-dimension.md
       - Special recipes: guide/special-recipes.md
