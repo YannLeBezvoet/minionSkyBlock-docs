@@ -39,6 +39,7 @@ nav:
       - Minions: guide/minions.md
       - Mining dimension: guide/mining-dimension.md
       - Special recipes: guide/special-recipes.md
+      - Biome Stones: guide/biome-stones.md
       - Tips: guide/tips.md
 
 markdown_extensions:
@@ -79,4 +80,5 @@ plugins:
             Minions: Minions
             Mining dimension: Dimension minière
             Special recipes: Recettes spéciales
+            Biome Stones: Pierres de biome
             Tips: Astuces
