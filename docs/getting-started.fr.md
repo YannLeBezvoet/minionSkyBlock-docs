@@ -2,7 +2,7 @@
 
 ## Installation
 
-1. Récupérez la dernière version du datapack depuis le dépôt : [github.com/YannLeBezvoet/minionSkyBlock](https://github.com/YannLeBezvoet/minionSkyBlock) (`Code > Download ZIP`, ou `git clone https://github.com/YannLeBezvoet/minionSkyBlock`).
+1. [Téléchargez la dernière version du datapack (ZIP)](https://github.com/YannLeBezvoet/minionSkyBlock/archive/refs/heads/main.zip). Si vous utilisez git, vous pouvez plutôt faire `git clone https://github.com/YannLeBezvoet/minionSkyBlock.git`, ce qui facilite les mises à jour futures avec `git pull`.
 2. Copiez le contenu du dépôt dans un dossier `minionSkyBlock` sous le dossier `datapacks` de votre monde (`.minecraft/saves/<monde>/datapacks/minionSkyBlock`).
 3. Chargez le monde et lancez `/reload`.
 4. Suivez les instructions en jeu sur votre île de départ, ou lisez le **[Guide des Minions](guide/minions.md)** pour le guide complet (Minions et craft).
