@@ -48,6 +48,11 @@ Le matériau suit une logique de progression :
 | Obsidienne | Obsidienne | Obsidienne ardente |
 | Glace | Glace | Glace compacte |
 
+Exemple avec le craft du Minion Chêne, Tier I (torche de redstone) et Tier II (bloc de redstone) :
+
+![Craft du Minion Chêne Tier I](../img/oak_t1.png)
+![Craft du Minion Chêne Tier II](../img/oak_t2.png)
+
 !!! tip "Résultat du craft"
     Le résultat est un objet spécial avec un nom coloré et un effet d'enchantement — c'est votre Minion, prêt à être placé.
 

@@ -48,6 +48,11 @@ The material follows a progression logic:
 | Obsidian | Obsidian | Crying Obsidian |
 | Ice | Ice | Packed Ice |
 
+For example, the Oak Minion craft, Tier I (redstone torch) and Tier II (redstone block):
+
+![Oak Minion Tier I craft](../img/oak_t1.png)
+![Oak Minion Tier II craft](../img/oak_t2.png)
+
 !!! tip "Crafting result"
     The result is a special item with a colored name and an enchanted glint — this is your Minion, ready to be placed.
 
