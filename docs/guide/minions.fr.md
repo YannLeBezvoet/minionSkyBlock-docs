@@ -116,15 +116,3 @@ Chaque Minion existe en **Tier I** et **Tier II**. Le Tier II est plus rapide et
 | Glace | 10 ticks | 5 ticks |
 
 Pour fabriquer un Tier II, remplacez la torche de redstone par un **bloc de redstone** et les matériaux par leur forme en bloc.
-
-## Progression suggérée
-
-1. **Minion Cobblestone T1** en premier — recette peu coûteuse (8 cobblestone + torche de redstone)
-2. Continuez à couper votre arbre et miner à la main pendant qu'il travaille, pour accumuler de quoi faire vos prochains Minions
-3. **Minion Blé T1** — craftez avec 8 blé + torche de redstone, vous nourrit et stocke pour un futur Minion Blé T2
-4. **Minion Bois T1** pour l'arbre que vous avez (Chêne, Épicéa, Bouleau, Jungle, Acacia, Chêne noir, Mangrove, Cerisier, Chêne pâle — tous fonctionnent pareil) — planches au lieu de bûches pour le T1
-5. Améliorez vos premiers Minions en **T2** (matériaux en bloc + bloc de redstone)
-6. Placez des **coffres** à côté de vos Minions pour une collecte automatique sans intervention
-
-!!! warning "Minions de minerai"
-    Les Minions Charbon/Cuivre/Fer/Or/Redstone/Lapis/Diamant/Émeraude/Sable/Gravier/Quartz/Obsidienne nécessitent que leurs matériaux bruts soient récoltés à la main d'abord — voir la **[Dimension minière](mining-dimension.md)** pour savoir où les trouver.

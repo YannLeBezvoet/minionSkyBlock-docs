@@ -116,15 +116,3 @@ Each Minion exists in **Tier I** and **Tier II**. Tier II is faster and has a be
 | Ice | 10 ticks | 5 ticks |
 
 To craft a T2, replace the redstone torch with a **redstone block** and the materials with their block form.
-
-## Suggested progression
-
-1. **Cobblestone Minion T1** first — cheap recipe (8 cobblestone + redstone torch)
-2. Keep chopping your tree and mining by hand while it works, to gather enough for your next Minions
-3. **Wheat Minion T1** — craft with 8 wheat + redstone torch, feeds you and stocks up for a future Wheat Minion T2
-4. **Wood Minion T1** for whichever tree you have (Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, Cherry, Pale Oak — all work the same way) — planks instead of logs for T1
-5. Upgrade your first Minions to **T2** (block materials + redstone block)
-6. Place **chests** next to your Minions for automatic collection with no intervention
-
-!!! warning "Ore minions"
-    Coal/Copper/Iron/Gold/Redstone/Lapis/Diamond/Emerald/Sand/Gravel/Quartz/Obsidian Minions need their raw materials gathered by hand first — see the **[Mining dimension](mining-dimension.md)** for where to find them.
